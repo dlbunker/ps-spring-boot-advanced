@@ -26,3 +26,13 @@ spring:
   data:
     rest:
       base-path: /api
+
+# Actuator Configuration
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,beans
+  endpoint:
+    beans:
+      enabled: true
